@@ -1,0 +1,26 @@
+{
+  "name": "keycloak-react-demo",
+  "version": "1.0.0",
+  "description": "Demo React application with Keycloak integration showcasing OIDC and RBAC",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=react-app",
+    "build": "npm run build --workspace=react-app",
+    "start:keycloak": "docker-compose up keycloak -d",
+    "start:all": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "clean": "npm run clean --workspaces"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
